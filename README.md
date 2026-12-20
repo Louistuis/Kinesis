@@ -135,3 +135,7 @@ Sit back, monitor the **Internal Brain** and **Task Manager** cards in your term
 
 ## ⚠️ Disclaimer
 Kinesis is an experimental autonomous AI agent capable of taking full control of your mouse and keyboard. **Always supervise the agent during operation.** Be ready to trigger the Global Fail-Safe if the agent begins to exhibit unintended behavior.
+
+## License
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
